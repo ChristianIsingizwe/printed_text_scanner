@@ -1,6 +1,3 @@
-# Enhanced OCR GUI with improved ROI handling and preprocessing
-# (Full updated script)
-
 import sys
 import os
 import cv2
